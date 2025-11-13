@@ -1,5 +1,9 @@
-## Hi there 👋
-
+## Hi there 😀
+I'm Joe, a software engineer from in California.
+- 🎨 My portfolio: [https://joeczubiak.com/portfolio](https://joeczubiak.com/portfolio)
+- 🔭 I’m currently working on [Barnacles](https://github.com/jcz530/barnacles)
+  - It's a desktop app to help developers view, run, and manage all of their local development projects.
+- 📫 How to reach me: [joeczubiak.com/contact](https://joeczubiak.com/contact)
 <!--
 **jcz530/jcz530** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
